@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+main{
+    height: 100%;
+    width: 100%;
+    gap: 10px;
+    display: flex;
+
+    section{
+        height: 100%;
+        flex-grow: 1;
+        background-position: center;
+        background-size: cover;
+        
+    }
+
+    section:hover{
+        flex-grow: 2;
+        transition:all 1s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+    }
+
+    section:nth-child(1){
+        background-image:url(./Niki\ Lauda.jpg);
+        
+    }
+    section:nth-child(2){
+        background-image: url(./Seena.jpg);
+    }
+    section:nth-child(3){
+        background-image: url(./Miachale.jpg);
+    }
+    section:nth-child(4){
+        background-image: url(./Hamilton.jpg);
+    }
+    section:nth-child(5){
+        background-image: url(./Max.jpg);
+    }
+}
